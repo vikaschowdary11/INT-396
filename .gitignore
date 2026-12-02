@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.pkl
+*.joblib
+!models/kmeans_model.pkl
+!models/preprocessing_pipeline.pkl
+!models/model_artifacts.joblib
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml
