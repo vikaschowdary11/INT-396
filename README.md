@@ -114,17 +114,6 @@ Then open `http://localhost:8501` in your browser.
 
 ---
 
-## Deploying to Streamlit Community Cloud
-
-1. Push this repository to GitHub (public repository recommended for free tier).
-2. Go to [share.streamlit.io](https://share.streamlit.io/) and sign in with GitHub.
-3. Click **Create app** and select:
-   - **Repository:** `<your-username>/<repo-name>`
-   - **Branch:** `main`
-   - **Main file path:** `app.py`
-4. Click **Deploy**.
-   - Pre-trained artifacts in `models/` are included for fast startup, and `utils/helpers.py` also includes an automatic training fallback if artifacts are ever absent.
-
 ---
 
 ## Limitations & Official References
